@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project data
+data/
+*.csv
+*.xlsx
+*.parquet
+
+# Trained models
+models/
+*.cbm
+*.pkl
+*.joblib
+catboost_info/
+
+# Local notebooks
+*_frozen.ipynb
+
+# Database credentials
+.env
+config_local.py
